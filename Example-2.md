@@ -99,6 +99,49 @@ library(cellSight)
 qc_plots<- qc_plots(individual_seurat_objects,"C:/Users/ranoj/Desktop/second_example/")
 
 ```
+![image](https://github.com/omicsEye/cellSight/assets/50858727/286eb456-16c8-471c-a85c-31d439ed767d)
+
+Quality Control (QC) Plots in single-cell
+QC plots are essential to assess the quality of your scRNA-seq experiment and identify potential issues that may impact downstream analyses.
+
+Overview of QC Plots
+cellSight offers several QC plots to help you evaluate different aspects of your single-cell dataset:
+
+1. Gene Expression Metrics
+Violin Plots: Display the distribution of gene expression across cells, aiding in the identification of highly variable genes.
+Box Plots: Show the spread and central tendency of gene expression, highlighting potential outliers.
+2. Cell-Level Metrics
+Scatter Plots: Visualize relationships between important metrics like the number of detected genes and total counts per cell.
+Feature Plots: Display expression levels of specific genes across all cells, allowing identification of potential outliers.
+3. Mitochondrial Content
+Mitochondrial Content Plots: Evaluate the percentage of mitochondrial genes in individual cells, identifying potential stress or low-quality cells.
+
+```{r}
+filtered_data <-filtering(individual_seurat_objects,"C:/Users/ranoj/Desktop/second_example/")
+
+```
+![image](https://github.com/omicsEye/cellSight/assets/50858727/29dd567e-166c-40e8-b388-d197edc446d5)
+
+The filtering step typically involves the following criteria:
+
+Cell Quality Metrics: Cells may be filtered based on metrics such as total number of genes detected per cell, total counts per cell, and the percentage of mitochondrial genes. Cells with unusually high or low values for these metrics may be indicative of poor quality or technical issues.
+
+Gene Expression Thresholds: Cells expressing an insufficient number of genes may be excluded. This helps remove potential ambient RNA contamination or low-quality cells with minimal transcriptional activity.
+
+Mitochondrial Gene Content: Cells with high percentages of mitochondrial genes may indicate stress or damage. Filtering out such cells helps improve the overall quality of the dataset.
+
+```
+sctransformed_data <- sctransform_integration(filtered_data,"C:/Users/ranoj/Desktop/second_example/")
+```
+![image](https://github.com/omicsEye/cellSight/assets/50858727/67cb8ad5-c89e-4f11-a9b8-50905b59cfce)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/6f0791d1-176f-481e-a3b8-8d52ebe7e325)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/bac64a9c-51cb-40fb-9eb3-bdeb4411e445)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/9255de2e-7a31-4f37-8817-9d932e2d5afb)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/7718e90b-4301-458c-8350-5145bcd4e722)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/3f02faa4-62b6-4b4a-a831-433f4443e054)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/0343ac83-ea45-49e1-ab71-918077ae148a)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/d3d7e3eb-4924-4c26-ae9a-8a1c90d2f4fb)
+
 
 
 
