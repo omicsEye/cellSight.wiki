@@ -1,6 +1,6 @@
 # Using cellSight package for performing standard qc and various downstream analyses on a single cell data :
 This vignette highlights a detailed example of the workflow for performing various quality control and differential analysis using the cellSight package on a single cell case vs control data. The cellSight package is an amalgamation of various packages namely Seurat and Tweedieverse developed by [satijalabs](https://satijalab.org/seurat/) and [himmelmallick](https://github.com/himelmallick/Tweedieverse?tab=readme-ov-file#basic-usage), but also describes the varied difference that makes the cellSight package unique and important in its self.
-### Install and load packages
+##  Install and load packages
 Install Bioconductor packages before installing cellSight on the R console:
 ```R
 # Install Bioconductor Manager and required packages
@@ -27,7 +27,7 @@ devtools::install_github("omicsEye/cellSight")
 library(cellSight)
 
 ```
-### Input
+## Input
 cellSight requires two inputs for performing its tasks. The first is the location of the single-cell data and the second is the location of the output file. The location of the single-cell data consists of three important components :
 
 **Barcodes** : Barcodes are unique identifiers assigned to individual cells during the scRNA-seq process. Each cell in the experiment is tagged with a distinct barcode, allowing researchers to differentiate and track individual cells throughout the sequencing process. Barcodes are crucial for identifying and quantifying gene expression in individual cells. They help associate the sequenced reads with specific cells, generating single-cell expression profiles. The features/genes refer to the genes or genomic elements whose expression is measured in the scRNA-seq experiment.
