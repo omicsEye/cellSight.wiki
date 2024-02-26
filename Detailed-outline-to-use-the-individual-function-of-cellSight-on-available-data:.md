@@ -121,17 +121,17 @@ Mitochondrial Content Plots: Evaluate the percentage of mitochondrial genes in i
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/2e37a14f-5685-4dbe-9a7c-cbfa084ae64e" alt="Image 4" width="150"/>
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/6629004d-8fc9-412b-959c-82636dad5d23" alt="Image 5" width="150"/>
 
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/f803cbb2-4129-4ec0-abf8-1bbba9f8d74a" alt="Image 1" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/f9463422-6a69-4694-9a8d-1abf1e7ff3fc" alt="Image 2" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/7d647ade-a9c8-4674-aafa-7aac9ba05039" alt="Image 3" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/5e0f6525-df07-40c9-a034-d2c8af8d8acf" alt="Image 4" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/fb409dab-66b2-4818-ab34-f98666200568" alt="Image 5" width="180"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/f803cbb2-4129-4ec0-abf8-1bbba9f8d74a" alt="Image 1" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/f9463422-6a69-4694-9a8d-1abf1e7ff3fc" alt="Image 2" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/7d647ade-a9c8-4674-aafa-7aac9ba05039" alt="Image 3" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/5e0f6525-df07-40c9-a034-d2c8af8d8acf" alt="Image 4" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/fb409dab-66b2-4818-ab34-f98666200568" alt="Image 5" width="150"/>
 
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/4511d77b-6605-44c4-84fd-0a931c1a40cf" alt="Image 1" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/bfd648de-eed3-492f-aa82-fb8ab5f17bbc" alt="Image 2" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/036e686c-c0b8-4e1c-8a8e-ad3b0ccc3a66" alt="Image 3" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/083ab0b6-b696-4b81-946a-280d595e1e1c" alt="Image 4" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/028d1791-f83f-4c00-922e-cdde8d5216b1" alt="Image 5" width="180"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/4511d77b-6605-44c4-84fd-0a931c1a40cf" alt="Image 1" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/bfd648de-eed3-492f-aa82-fb8ab5f17bbc" alt="Image 2" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/036e686c-c0b8-4e1c-8a8e-ad3b0ccc3a66" alt="Image 3" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/083ab0b6-b696-4b81-946a-280d595e1e1c" alt="Image 4" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/028d1791-f83f-4c00-922e-cdde8d5216b1" alt="Image 5" width="150"/>
 
 ```{r}
 
