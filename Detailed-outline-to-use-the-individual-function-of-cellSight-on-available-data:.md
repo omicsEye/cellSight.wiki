@@ -115,11 +115,11 @@ Feature Plots: Display expression levels of specific genes across all cells, all
 3. Mitochondrial Content
 Mitochondrial Content Plots: Evaluate the percentage of mitochondrial genes in individual cells, identifying potential stress or low-quality cells.
 
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/0e437d66-9cc9-4f9d-8993-3ce5f856f03e" alt="Image 1" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/8d4c3d95-fd2d-467b-9d5a-97180b951b89" alt="Image 2" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/ae84f449-2a7e-48b3-b13a-46453ff07500" alt="Image 3" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/2e37a14f-5685-4dbe-9a7c-cbfa084ae64e" alt="Image 4" width="180"/>
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/6629004d-8fc9-412b-959c-82636dad5d23" alt="Image 5" width="180"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/0e437d66-9cc9-4f9d-8993-3ce5f856f03e" alt="Image 1" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/8d4c3d95-fd2d-467b-9d5a-97180b951b89" alt="Image 2" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/ae84f449-2a7e-48b3-b13a-46453ff07500" alt="Image 3" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/2e37a14f-5685-4dbe-9a7c-cbfa084ae64e" alt="Image 4" width="150"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/6629004d-8fc9-412b-959c-82636dad5d23" alt="Image 5" width="150"/>
 
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/f803cbb2-4129-4ec0-abf8-1bbba9f8d74a" alt="Image 1" width="180"/>
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/f9463422-6a69-4694-9a8d-1abf1e7ff3fc" alt="Image 2" width="180"/>
