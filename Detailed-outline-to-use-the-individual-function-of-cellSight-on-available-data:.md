@@ -93,6 +93,7 @@ for (subject in subjects) {
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/5a64a4d0-33c1-442b-b0e8-488c523ab807)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/4bd23b81-181d-45c2-99d7-2b5b2381c009)
 
+## Running individual function in cellSight:
 ```{r}
 library(cellSight)
 qc_plots<- qc_plots(individual_seurat_objects,"C:/Users/ranoj/Desktop/second_example/")
