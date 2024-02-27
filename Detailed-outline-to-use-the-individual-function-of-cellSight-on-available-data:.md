@@ -114,7 +114,7 @@ Scatter Plots: Visualize relationships between important metrics like the number
 Feature Plots: Display expression levels of specific genes across all cells, allowing identification of potential outliers.
 3. Mitochondrial Content
 Mitochondrial Content Plots: Evaluate the percentage of mitochondrial genes in individual cells, identifying potential stress or low-quality cells.
-
+### Output
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/0e437d66-9cc9-4f9d-8993-3ce5f856f03e" alt="Image 1" width="150"/>
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/8d4c3d95-fd2d-467b-9d5a-97180b951b89" alt="Image 2" width="150"/>
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/ae84f449-2a7e-48b3-b13a-46453ff07500" alt="Image 3" width="150"/>
@@ -161,13 +161,40 @@ sctransformed_data <- sctransform_integration(filtered_data,"C:/Users/ranoj/Desk
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/0343ac83-ea45-49e1-ab71-918077ae148a)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/d3d7e3eb-4924-4c26-ae9a-8a1c90d2f4fb)
 
+The above function performs two important tasks: normalization using sctransform and integration. In the intricate realm of single-cell RNA sequencing (scRNA-seq), advancements in data processing and integration methodologies have become pivotal for unraveling the complexities inherent in cellular transcriptomes. One such transformative approach, SCTransform, serves as a beacon for addressing challenges like high dropout rates and low counts within scRNA-seq datasets. Simultaneously, the process of integration emerges as a crucial endeavor, offering a means to harmonize diverse datasets from distinct experimental conditions. Together, these methodologies elevate the precision and interpretability of scRNA-seq analyses, enabling researchers to glean nuanced insights into the molecular intricacies of individual cells.
 
+1. SCTransform:
+sctransform is a method used for normalizing and transforming single-cell RNA-seq data. It is particularly beneficial for addressing challenges such as high dropout rates and low counts inherent in single-cell datasets. The method aims to stabilize variance across expression levels, making the data more amenable to downstream analyses, such as clustering and differential expression.
+Applying sctransform to a single-cell RNA-seq dataset allows you to obtain transformed expression values that are more suitable for statistical analyses and visualization.
 
+2. Integration:
+Integration, in the context of single-cell RNA-seq data, refers to the process of combining or aligning multiple datasets to enable joint analysis. This is often necessary when dealing with data from different batches, experiments, or conditions.
+Integration methods aim to reduce batch effects and allow for a more accurate comparison of cells across datasets. The goal is to harmonize datasets, making them comparable and facilitating the identification of shared biological signals.
 
+```{r}
+# Assuming 'sctransformed_data' is your Seurat object
+#Changing the variable names to sample and type to create the plots
+sctransformed_data$sample <- sctransformed_data$age
+sctransformed_data$type <- sctransformed_data$subj
 
+#Running the function to find the clusters present in the data
+pca_clusters <- pca_clustering(sctransformed_data,"C:/Users/ranoj/Desktop/second_example/")
 
+```
+![image](https://github.com/omicsEye/cellSight/assets/50858727/ef40dabb-251a-4920-9fa4-3a36099e0760)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/61f9643c-df91-413f-9328-32005582076b)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/bdca0e37-ce42-40fb-958c-0ac599bac656)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/f296a094-9bab-4577-80d3-b9ab2546169b)
+![image](https://github.com/omicsEye/cellSight/assets/50858727/dff88ae9-6aa4-4144-88df-e62f8d5d01c6)
 
+### Output
 
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/800861d1-7995-40af-9ccf-5e66e9c712c6" alt="Image 1" width="250"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/77ac7b86-5eea-48d5-9b2b-df312e860620" alt="Image 2" width="250"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/dba28aa9-38b5-418c-9945-dfb738c41626" alt="Image 3" width="250"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/bc537b28-434f-46f4-aa38-36de4d826f60" alt="Image 4" width="250"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/306b9a09-af5f-4eb1-a8ef-b4c4fa9fc442" alt="Image 5" width="250"/>
+<img src="https://github.com/omicsEye/cellSight/assets/50858727/b381b585-d5b5-4896-a264-1af84a48c7ae" alt="Image 6" width="250"/>
 
 
 
