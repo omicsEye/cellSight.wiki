@@ -32,22 +32,22 @@ library(cellSight)
 ## Loading the data from NCBI GEO:
 
 ```
-#Downloading from the GEO servers the desired files.
-# Define the URL and filename
-url <- "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130973/GSE130973_seurat_analysis_lyko.rds.gz"
+library(R.utils)
+library(Seurat)
+url <- "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE130973&format=file&file=GSE130973%5Fseurat%5Fanalysis%5Flyko%2Erds%2Egz"
 filename <- "GSE130973_seurat_analysis_lyko.rds.gz"
 
 # Define the destination directory
-destination_dir <- "C:/Users/ranoj/Desktop/test/"
+destination_dir <- "C:/Users/ranoj/Desktop/test"
 
 # Create the destination path
 destination_path <- file.path(destination_dir, filename)
 
 # Download the file
-download.file(url, destfile = destination_path, mode = "wb")
+GET(url, write_disk(destination_path,overwrite = TRUE))
 
 # Unzip the file
-unzip(destination_path, exdir = destination_dir)
+gunzip(destination_path)
 
 # Optional: Remove the original compressed file
 file.remove(destination_path)
