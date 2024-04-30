@@ -1,5 +1,5 @@
 
-This vignette highlights a detailed example of the workflow for performing various quality control and differential analysis using the cellSight package on a single cell case vs control data. The cellSight package is an amalgamation of various packages namely Seurat and Tweedieverse developed by [satijalabs](https://satijalab.org/seurat/) and [himmelmallick](https://github.com/himelmallick/Tweedieverse?tab=readme-ov-file#basic-usage), but also describes the varied difference that makes the cellSight package unique and important in its self.
+This vignette highlights a detailed example of the workflow for performing various quality control and differential analysis using the cellSight package on a single cell case vs control data. The cellSight package is an amalgamation of various packages namely [Seurat] (https://satijalab.org/seurat/) and [Tweedieverse] (https://github.com/himelmallick/Tweedieverse?tab=readme-ov-file#basic-usage), but also describes the varied difference that makes the cellSight package unique and important in its self.
 ##  Install and load packages
 Install Bioconductor packages before installing cellSight on the R console:
 ```R
