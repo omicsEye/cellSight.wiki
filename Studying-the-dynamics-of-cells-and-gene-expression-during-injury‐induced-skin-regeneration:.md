@@ -46,7 +46,11 @@ cellSight("C:/Users/ranoj/Box/snRNA_CellRanger_Wound_nonWound/data/","C:/Users/r
 ```
      
 ![img-1](https://github.com/omicsEye/cellSight/assets/50858727/dec53c7b-d6ec-4f59-a791-b8e25b5cb88d)
-<img src="https://github.com/omicsEye/cellSight/assets/50858727/6b12fd39-f462-4744-90d9-718444f69eca", width="250">
+
+
+The output produces 4 qc plots that are used to assess the quality of single-cell RNA sequencing (scRNA-seq) data. These plots provide visualizations that help researchers identify any potential issues or biases in the dataset before proceeding with downstream analyses.
+ 
+![qcplot_grid_joined_1](https://github.com/omicsEye/cellSight/assets/50858727/2bcd1f77-5c42-4ad2-98d8-67de84970ccb = 250x250)
 
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/e1fa5f57-027e-45b0-82dc-058bedef2a19)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/6a47e155-b31b-4813-831c-a9a56d624bfb)
