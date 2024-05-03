@@ -49,9 +49,11 @@ cellSight("C:/Users/ranoj/Box/snRNA_CellRanger_Wound_nonWound/data/","C:/Users/r
 
 
 The output produces 4 qc plots that are used to assess the quality of single-cell RNA sequencing (scRNA-seq) data. These plots provide visualizations that help researchers identify any potential issues or biases in the dataset before proceeding with downstream analyses.
- 
 
-![](plots/qcplot_grid_joined_1.png)
+ 1)Gene Detection Rate: This metric indicates how many unique genes are detected in each cell. Low gene detection rates could indicate poor quality cells or technical issues during library preparation or sequencing.
+2)Total Counts per Cell: This reflects the total number of reads or UMIs (Unique Molecular Identifiers) detected in each cell. Extreme variations in total counts per cell may suggest issues such as cell lysis, doublet capture, or differences in library preparation efficiency.
+3)Percentage of Mitochondrial Genes: Mitochondrial genes are often used as a proxy for cell stress or damage because they are highly expressed when cells are stressed or dying. A high percentage of mitochondrial genes in a cell may indicate poor quality.
+4)Relationship Between QC Metrics: QC plots often visualize the relationships between different QC metrics. For example, a scatterplot of total counts per cell versus the percentage of mitochondrial genes can reveal patterns such as an increase in mitochondrial gene percentage with decreasing total counts, indicating cell stress or damage.
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/e1fa5f57-027e-45b0-82dc-058bedef2a19)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/6a47e155-b31b-4813-831c-a9a56d624bfb)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/0b6236ef-081c-4961-a5bb-0f1c5aa415ee)
