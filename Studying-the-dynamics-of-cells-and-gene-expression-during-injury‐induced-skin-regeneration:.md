@@ -47,7 +47,11 @@ cellSight("C:/Users/ranoj/Box/snRNA_CellRanger_Wound_nonWound/data/","C:/Users/r
      
 ![img-1](https://github.com/omicsEye/cellSight/assets/50858727/dec53c7b-d6ec-4f59-a791-b8e25b5cb88d)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/e1fa5f57-027e-45b0-82dc-058bedef2a19)
-![qcplot_grid_joined_1](https://github.com/omicsEye/cellSight/assets/50858727/036dd1b1-16cd-4ee7-ae45-cfbaca6bcf0c)
+<p float="left">
+  <img src="plots/integrated_snn_res(0.2).png" width="250" />
+  <img src="plots/integrated_snn_res(0.6).png" width="250" />
+  <img src="plots/integrated_snn_res(0.8).png" width="250" />
+</p>
 
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/6a47e155-b31b-4813-831c-a9a56d624bfb)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/0b6236ef-081c-4961-a5bb-0f1c5aa415ee)
