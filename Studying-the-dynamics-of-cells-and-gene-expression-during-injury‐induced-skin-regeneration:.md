@@ -48,9 +48,12 @@ cellSight("C:/Users/ranoj/Box/snRNA_CellRanger_Wound_nonWound/data/","C:/Users/r
 ![img-1](https://github.com/omicsEye/cellSight/assets/50858727/dec53c7b-d6ec-4f59-a791-b8e25b5cb88d)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/e1fa5f57-027e-45b0-82dc-058bedef2a19)
 <p float="left">
-  <img src="plots/integrated_snn_res(0.2).png" width="250" />
-  <img src="plots/integrated_snn_res(0.6).png" width="250" />
-  <img src="plots/integrated_snn_res(0.8).png" width="250" />
+  
+![qcplot_grid_joined_1](https://github.com/omicsEye/cellSight/assets/50858727/c22cc064-c96d-46ad-a47b-da4f874cd906)
+![qcplot_grid_joined_2](https://github.com/omicsEye/cellSight/assets/50858727/cf0c429a-12e8-475f-baa6-b4a78b83f223)
+![qcplot_grid_joined_3](https://github.com/omicsEye/cellSight/assets/50858727/774c539d-4402-4e52-8e16-86024272cc71)
+![qcplot_grid_joined_4](https://github.com/omicsEye/cellSight/assets/50858727/e1bb2a8f-c6c4-4c68-b2c6-6516bc418aac)
+
 </p>
 
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/6a47e155-b31b-4813-831c-a9a56d624bfb)
