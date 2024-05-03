@@ -50,10 +50,17 @@ cellSight("C:/Users/ranoj/Box/snRNA_CellRanger_Wound_nonWound/data/","C:/Users/r
 
 The output produces 4 qc plots that are used to assess the quality of single-cell RNA sequencing (scRNA-seq) data. These plots provide visualizations that help researchers identify any potential issues or biases in the dataset before proceeding with downstream analyses.
 
- 1)Gene Detection Rate: This metric indicates how many unique genes are detected in each cell. Low gene detection rates could indicate poor quality cells or technical issues during library preparation or sequencing.
-2)Total Counts per Cell: This reflects the total number of reads or UMIs (Unique Molecular Identifiers) detected in each cell. Extreme variations in total counts per cell may suggest issues such as cell lysis, doublet capture, or differences in library preparation efficiency.
-3)Percentage of Mitochondrial Genes: Mitochondrial genes are often used as a proxy for cell stress or damage because they are highly expressed when cells are stressed or dying. A high percentage of mitochondrial genes in a cell may indicate poor quality.
-4)Relationship Between QC Metrics: QC plots often visualize the relationships between different QC metrics. For example, a scatterplot of total counts per cell versus the percentage of mitochondrial genes can reveal patterns such as an increase in mitochondrial gene percentage with decreasing total counts, indicating cell stress or damage.
+ 1) Gene Detection Rate: This metric indicates how many unique genes are detected in each cell. Low gene detection rates could indicate poor quality cells or technical issues during library preparation or sequencing.
+
+2) Total Counts per Cell: This reflects the total number of reads or UMIs (Unique Molecular Identifiers) detected in each cell. Extreme variations in total counts per cell may suggest issues such as cell lysis, doublet capture, or differences in library preparation efficiency.
+
+3) Percentage of Mitochondrial Genes: Mitochondrial genes are often used as a proxy for cell stress or damage because they are highly expressed when cells are stressed or dying. A high percentage of mitochondrial genes in a cell may indicate poor quality.
+
+4) Relationship Between QC Metrics: QC plots often visualize the relationships between different QC metrics. For example, a scatterplot of total counts per cell versus the percentage of mitochondrial genes can reveal patterns such as an increase in mitochondrial gene percentage with decreasing total counts, indicating cell stress or damage.
+
+<img width="1022" alt="Screen Shot 2024-05-03 at 1 06 11 PM" src="https://github.com/omicsEye/cellSight/assets/50858727/07c5b0ad-babb-4bfb-a536-15fdd3a0f42a">
+
+
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/e1fa5f57-027e-45b0-82dc-058bedef2a19)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/6a47e155-b31b-4813-831c-a9a56d624bfb)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/0b6236ef-081c-4961-a5bb-0f1c5aa415ee)
@@ -65,6 +72,9 @@ The output produces 4 qc plots that are used to assess the quality of single-cel
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/2098c072-e304-4e38-96a3-a4d90376d539)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/c824d603-3d1e-42af-a01b-de403548bc25)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/c7d29d37-1326-4830-b3fc-871d2da3271a)
+
+The output shows the integrated UMAP plot of the 4 different datasets. The data were integrated using anchor genes and after the integration, the package created the Umap plots for the integrated dataset. The UMAP plot in cellSight shows a two-dimensional visualization of single-cell RNA sequencing data, where cells are arranged based on their transcriptional similarity, facilitating the identification of distinct cell populations and their relationships within the dataset. Alongside the UMAP plots cellSight also produces plots detailing how well the different datasets were integrated showing the robustness of the integration technique.
+<img width="921" alt="Screen Shot 2024-05-03 at 1 19 51 PM" src="https://github.com/omicsEye/cellSight/assets/50858727/cd09e2b3-3e40-4c46-86f4-b1836095cc58">
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/b791787f-a62b-4182-99d6-e9ca46d1178c)
 
 
