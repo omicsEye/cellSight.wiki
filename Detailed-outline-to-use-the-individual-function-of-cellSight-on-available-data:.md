@@ -83,6 +83,7 @@ for (subject in subjects) {
 
   # Store the subset Seurat object in the list
   individual_seurat_objects[[subject]] <- subset_seurat_object
+  Idents(individual_seurat_objects[[subject]]) <- "SeuratProject"
 
 }
 
