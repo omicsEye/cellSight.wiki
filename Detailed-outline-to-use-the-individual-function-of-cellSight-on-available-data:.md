@@ -34,6 +34,7 @@ library(cellSight)
 ```
 library(R.utils)
 library(Seurat)
+library(httr)
 url <- "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE130973&format=file&file=GSE130973%5Fseurat%5Fanalysis%5Flyko%2Erds%2Egz"
 filename <- "GSE130973_seurat_analysis_lyko.rds.gz"
 
