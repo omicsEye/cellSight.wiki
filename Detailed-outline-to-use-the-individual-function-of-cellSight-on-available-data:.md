@@ -32,6 +32,8 @@ library(cellSight)
 ## Loading the data from NCBI GEO:
 
 ```
+#Installthe required package if missing
+install.packages("R.utils")
 library(R.utils)
 library(Seurat)
 library(httr)
