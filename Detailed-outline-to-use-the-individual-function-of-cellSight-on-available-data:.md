@@ -201,5 +201,23 @@ pca_clusters <- pca_clustering(sctransformed_data,"C:/Users/ranoj/Desktop/second
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/306b9a09-af5f-4eb1-a8ef-b4c4fa9fc442" alt="Image 5" width="250"/>
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/b381b585-d5b5-4896-a264-1af84a48c7ae" alt="Image 6" width="250"/>
 
+Tweedieverse is an emerging toolkit designed for differential expression (DE) analysis, providing a robust approach to handling the complexities inherent in gene expression data. Unlike traditional methods that assume normality, Tweedieverse takes advantage of the Tweedie distribution, which is well-suited for modeling the zero-inflated and over-dispersed nature of count data, common in transcriptomics. Accommodating continuous and discrete components allows for a more accurate estimation of gene expression variability. This improves the identification of differentially expressed genes, especially in datasets characterized by a high degree of sparsity. Additionally, the flexibility of Tweedieverse makes it ideal for various types of omics data, facilitating comprehensive and nuanced biological interpretations.
 
+```R
+#Following the results from the paper and naming the clusters accordingly based on marker genes:
+Idents(pca_clusters) = pca_clusters$integrated_snn_res.0.6
+new.cluster.ids <- c("Sec-Pap","Mac/DC1","VascEC1","Kerat_diff1","Kerat_diff2","T-cells","Pro-Inf","Kerat_diff3",
+                     "Pericytes1","Mesc","SR","Entro","Mac/DC2","Pericytes2","LymphEC","Mac/DC3","Melanocytes")
+names(new.cluster.ids) <- levels(pca_clusters)
+pca_clusters <- RenameIdents(pca_clusters, new.cluster.ids)
+##Adding the identity of each clusters as a meta data to the object
+pca_clusters$Celltype <- Idents(pca_clusters)
+##Running tweedieverse for finding the differentially expressed (DE) genes in each celltype, for each group in the celltype
+##In our scenario the metadata we are considering is "age". Tweediverse will find DE genes in each celltype for the metadata "age", where
+##age can be divided into two groups.
+tweedie <- tweedieverse_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/",imp_var = "age")
+```
 
+![tweedie](https://github.com/user-attachments/assets/5c2c26d7-d302-4df0-9d3a-b04ebf88b229)
+![tweedie1](https://github.com/user-attachments/assets/a4152582-42d5-45a0-9159-14442c4c0d07)
+![tweedie2](https://github.com/user-attachments/assets/b519abe0-6d9b-4904-9796-5edd476d80ed)
