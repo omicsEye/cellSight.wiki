@@ -215,7 +215,7 @@ pca_clusters$Celltype <- Idents(pca_clusters)
 ##Running tweedieverse for finding the differentially expressed (DE) genes in each celltype, for each group in the celltype
 ##In our scenario the metadata we are considering is "age". Tweediverse will find DE genes in each celltype for the metadata "age", where
 ##age can be divided into two groups.
-tweedie <- tweedieverse_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/",imp_var = "age")
+tweedie <- de_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/",imp_var = "age")
 ```
 
 ![tweedie](https://github.com/user-attachments/assets/5c2c26d7-d302-4df0-9d3a-b04ebf88b229)
