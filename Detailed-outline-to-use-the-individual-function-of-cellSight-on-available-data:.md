@@ -232,4 +232,4 @@ cellcomm <- cellcomm_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/
 ### Output
 
 <img src="https://github.com/user-attachments/assets/fa447afb-a584-495d-b663-68bc3ce02880" alt="Image 1" width="400"/>
-<img src="https://github.com/user-attachments/assets/e3bd52e4-78bd-41ac-8714-590385db36f3" alt="Image 1" width="400"/>
+<img src="https://github.com/user-attachments/assets/e3bd52e4-78bd-41ac-8714-590385db36f3" alt="Image 2" width="400"/>
