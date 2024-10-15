@@ -223,6 +223,8 @@ tweedie <- de_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/",imp_v
 ![tweedie2](https://github.com/user-attachments/assets/b519abe0-6d9b-4904-9796-5edd476d80ed)
 
 
+Cell communication, or cell signaling, is the process by which cells interact with each other to coordinate a wide range of biological activities, from growth and development to immune responses and tissue repair. This communication occurs through signaling molecules such as proteins, hormones, and neurotransmitters that are secreted by one cell and received by another via receptors on the cell surface. These signals can trigger various responses inside the recipient cell, leading to changes in gene expression, metabolic activity, or behavior. Cell communication is critical for maintaining homeostasis in multicellular organisms, ensuring that different cell types work together harmoniously. Disruptions in these signaling pathways can lead to diseases such as cancer, autoimmune disorders, and developmental abnormalities. Understanding cell communication provides insights into how complex biological systems function and opens avenues for therapeutic interventions.
+
 ```R
 cellcomm <- cellcomm_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/",imp_var = "OLD", species = "human")
 ```
