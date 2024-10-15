@@ -221,3 +221,13 @@ tweedie <- de_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/",imp_v
 ![tweedie](https://github.com/user-attachments/assets/5c2c26d7-d302-4df0-9d3a-b04ebf88b229)
 ![tweedie1](https://github.com/user-attachments/assets/a4152582-42d5-45a0-9159-14442c4c0d07)
 ![tweedie2](https://github.com/user-attachments/assets/b519abe0-6d9b-4904-9796-5edd476d80ed)
+
+
+```R
+cellcomm <- cellcomm_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/",imp_var = "OLD", species = "human")
+```
+![image](https://github.com/user-attachments/assets/b91350eb-bed5-4015-b708-bd4c01df45eb)
+![image](https://github.com/user-attachments/assets/d230db3c-f4aa-48be-8361-53b0e549e1d9)
+
+###Output
+<img src="https://github.com/user-attachments/assets/fa447afb-a584-495d-b663-68bc3ce02880" alt="Image 1" width="250"/>
