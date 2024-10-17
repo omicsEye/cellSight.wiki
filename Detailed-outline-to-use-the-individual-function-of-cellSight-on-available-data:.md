@@ -236,7 +236,8 @@ cellcomm <- cellcomm_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/
 The plot visualizes the number of interactions between different cell types.Each node (circle) represents a specific cell type or cell group.
 The size of the node (vertex.weight) represents the size of that cell population (group size). The edges (lines connecting nodes) represent the interactions between cell types. The thicker or more prominent the edge, the greater the number of interactions between the connected cell types.
 This plot highlights how often cells from different cell types communicate with one another. A thicker edge between two cell types indicates more frequent communication. This plot is useful for identifying which cell types are more actively involved in cellular communication.
-2. Interaction Weight/Strength Plot (weight):
+
+**2. Interaction Weight/Strength Plot (weight):**
 The plot visualizes the strength or weight of the interactions between different cell types, which reflects the intensity or strength of the signaling between them.The nodes still represent cell types, and their sizes reflect the population sizes.
 The edges in this plot represent the interaction strength (based on molecular signaling pathways). Thicker or bolder edges represent stronger interactions. This plot allows you to see not just the number of interactions but how strong or influential the signaling is between different cell types. Even if a pair of cell types doesn't interact frequently, the signaling might be stronger in those few interactions, giving insights into critical communication pathways.
 
