@@ -232,7 +232,8 @@ cellcomm <- cellcomm_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/
 ![image](https://github.com/user-attachments/assets/d230db3c-f4aa-48be-8361-53b0e549e1d9)
 
 ### Output
-1. Interaction Count Plot (count):
+
+**1. Interaction Count Plot (count):**
 The plot visualizes the number of interactions between different cell types.Each node (circle) represents a specific cell type or cell group.
 The size of the node (vertex.weight) represents the size of that cell population (group size). The edges (lines connecting nodes) represent the interactions between cell types. The thicker or more prominent the edge, the greater the number of interactions between the connected cell types.
 This plot highlights how often cells from different cell types communicate with one another. A thicker edge between two cell types indicates more frequent communication. This plot is useful for identifying which cell types are more actively involved in cellular communication.
