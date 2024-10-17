@@ -240,5 +240,6 @@ This plot highlights how often cells from different cell types communicate with 
 The plot visualizes the strength or weight of the interactions between different cell types, which reflects the intensity or strength of the signaling between them.The nodes still represent cell types, and their sizes reflect the population sizes.
 The edges in this plot represent the interaction strength (based on molecular signaling pathways). Thicker or bolder edges represent stronger interactions. This plot allows you to see not just the number of interactions but how strong or influential the signaling is between different cell types. Even if a pair of cell types doesn't interact frequently, the signaling might be stronger in those few interactions, giving insights into critical communication pathways.
 
-<img src="https://github.com/user-attachments/assets/fa447afb-a584-495d-b663-68bc3ce02880" alt="Image 1" width="400"/>
-<img src="https://github.com/user-attachments/assets/e3bd52e4-78bd-41ac-8714-590385db36f3" alt="Image 2" width="400"/>
+<img src="https://github.com/user-attachments/assets/35e6478a-0d0b-48fa-a6b9-4b89f607b5a3" alt="Image 2" width="400"/>
+<img src="https://github.com/user-attachments/assets/b248bce5-f9c0-4caa-bdfc-73175a63331d" alt="Image 1" width="400"/>
+
