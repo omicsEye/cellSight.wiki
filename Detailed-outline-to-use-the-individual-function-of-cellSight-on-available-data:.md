@@ -119,7 +119,7 @@ Scatter Plots: Visualize relationships between important metrics like the number
 Feature Plots: Display expression levels of specific genes across all cells, allowing identification of potential outliers.
 3. Mitochondrial Content
 Mitochondrial Content Plots: Evaluate the percentage of mitochondrial genes in individual cells, identifying potential stress or low-quality cells.
-### Output
+### Quality control output
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/0e437d66-9cc9-4f9d-8993-3ce5f856f03e" alt="Image 1" width="150"/>
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/8d4c3d95-fd2d-467b-9d5a-97180b951b89" alt="Image 2" width="150"/>
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/ae84f449-2a7e-48b3-b13a-46453ff07500" alt="Image 3" width="150"/>
@@ -192,7 +192,7 @@ pca_clusters <- pca_clustering(sctransformed_data,"C:/Users/ranoj/Desktop/second
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/f296a094-9bab-4577-80d3-b9ab2546169b)
 ![image](https://github.com/omicsEye/cellSight/assets/50858727/dff88ae9-6aa4-4144-88df-e62f8d5d01c6)
 
-### Output
+### Clustering output
 
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/800861d1-7995-40af-9ccf-5e66e9c712c6" alt="Image 1" width="250"/>
 <img src="https://github.com/omicsEye/cellSight/assets/50858727/77ac7b86-5eea-48d5-9b2b-df312e860620" alt="Image 2" width="250"/>
@@ -231,7 +231,7 @@ cellcomm <- cellcomm_analysis(pca_clusters,"C:/Users/conference/Desktop/compbio/
 ![image](https://github.com/user-attachments/assets/b91350eb-bed5-4015-b708-bd4c01df45eb)
 ![image](https://github.com/user-attachments/assets/d230db3c-f4aa-48be-8361-53b0e549e1d9)
 
-### Output
+### Cell communication output
 
 **1. Interaction Count Plot (count):**
 The plot visualizes the number of interactions between different cell types.Each node (circle) represents a specific cell type or cell group.
